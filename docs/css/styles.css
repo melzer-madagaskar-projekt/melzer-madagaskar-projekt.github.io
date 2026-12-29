@@ -3,14 +3,17 @@
    =================== */
 
 :root {
-  --bg: #0b1220;
-  --card: #121b2f;
-  --text: #eaf0ff;
-  --muted: #b9c3dd;
-  --accent: #4fd1c5;
-  --accent2: #7aa7ff;
-  --border: rgba(255, 255, 255, 0.12);
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --bg: #f7f1e8;
+  --card: #ffffff;
+  --text: #2b1d14;
+  --muted: #5e4a3c;
+  --accent: #b5452a;
+  --accent2: #d98e32;
+  --border: rgba(91, 52, 30, 0.12);
+  --surface: #faf3ea;
+  --heading-font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --radius: 22px;
+  --shadow: 0 8px 28px rgba(91, 52, 30, 0.08);
 }
 
 * {
@@ -25,8 +28,7 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   background:
-    radial-gradient(1200px 600px at 15% 0%, rgba(79, 209, 197, 0.18), transparent 55%),
-    radial-gradient(900px 500px at 80% 10%, rgba(122, 167, 255, 0.18), transparent 60%),
+    radial-gradient(900px 450px at 100% 0%, rgba(217, 142, 50, 0.14), transparent 60%),
     var(--bg);
   color: var(--text);
   line-height: 1.55;
@@ -91,7 +93,7 @@ section {
   position: sticky;
   top: 0;
   backdrop-filter: blur(10px);
-  background: rgba(11, 18, 32, 0.75);
+  background: rgba(255, 255, 255, 0.92);
   border-bottom: 1px solid var(--border);
   z-index: 10;
 }
@@ -120,8 +122,7 @@ section {
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, rgba(79, 209, 197, 0.95), rgba(122, 167, 255, 0.95));
-  box-shadow: var(--shadow);
+  background: radial-gradient(circle at 35% 35%, var(--accent2) 0 40%, var(--accent) 41%);
 }
 
 nav ul {
@@ -146,7 +147,7 @@ nav a {
 nav a:hover {
   color: var(--text);
   border-color: var(--border);
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--surface);
 }
 
 /* ===================
@@ -154,16 +155,16 @@ nav a:hover {
    =================== */
 
 .panel {
-  background: rgba(18, 27, 47, 0.85);
-  border: 1px solid var(--border);
-  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
   box-shadow: var(--shadow);
   padding: 24px;
 }
 
 .card {
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface);
   border-radius: 16px;
   padding: 20px;
 }
@@ -192,7 +193,7 @@ nav a:hover {
   padding: 10px 12px;
   border-radius: 12px;
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface);
   color: var(--text);
   transition: filter 0.2s ease;
 }
@@ -202,8 +203,10 @@ nav a:hover {
 }
 
 .btn.primary {
-  border-color: rgba(79, 209, 197, 0.45);
-  background: linear-gradient(135deg, rgba(79, 209, 197, 0.18), rgba(122, 167, 255, 0.18));
+  border-color: transparent;
+  background: var(--accent);
+  color: #fff;
+  padding: 12px 22px;
 }
 
 .ctaRow {
@@ -236,7 +239,7 @@ nav a:hover {
 
 .kontakt-box,
 .verein-box {
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.25rem;
@@ -293,7 +296,7 @@ nav a:hover {
 
 /* Bankdaten */
 .bank-details {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1rem;
@@ -331,8 +334,8 @@ nav a:hover {
   gap: 0.35rem;
   padding: 0.3rem 0.6rem;
   font-size: 0.8rem;
-  background: rgba(79, 209, 197, 0.1);
-  border: 1px solid rgba(79, 209, 197, 0.3);
+  background: rgba(181, 69, 42, 0.1);
+  border: 1px solid rgba(181, 69, 42, 0.3);
   border-radius: 6px;
   cursor: pointer;
   color: var(--accent);
@@ -340,12 +343,12 @@ nav a:hover {
 }
 
 .copy-btn:hover {
-  background: rgba(79, 209, 197, 0.2);
-  border-color: rgba(79, 209, 197, 0.5);
+  background: rgba(181, 69, 42, 0.2);
+  border-color: rgba(181, 69, 42, 0.5);
 }
 
 .copy-btn.copied {
-  background: rgba(79, 209, 197, 0.25);
+  background: rgba(181, 69, 42, 0.25);
   border-color: var(--accent);
 }
 
@@ -391,7 +394,7 @@ nav a:hover {
 .spendenbescheinigung {
   margin-top: 1.25rem;
   padding: 1rem;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
 }
@@ -489,7 +492,7 @@ nav a:hover {
   margin: 0 auto 18px;
   border-radius: 50%;
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface);
   border: 2px solid var(--border);
   display: flex;
   align-items: center;
@@ -520,7 +523,7 @@ nav a:hover {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface);
   border: 1px solid var(--border);
   width: 42px;
   height: 42px;
@@ -534,8 +537,8 @@ nav a:hover {
 }
 
 .slide-nav:hover {
-  background: rgba(79, 209, 197, 0.15);
-  border-color: rgba(79, 209, 197, 0.4);
+  background: rgba(181, 69, 42, 0.15);
+  border-color: rgba(181, 69, 42, 0.4);
   color: var(--accent);
 }
 
@@ -562,12 +565,12 @@ nav a:hover {
 }
 
 .dot:hover {
-  background: rgba(79, 209, 197, 0.4);
+  background: rgba(181, 69, 42, 0.4);
 }
 
 .dot.active {
   background: var(--accent);
-  box-shadow: 0 0 8px rgba(79, 209, 197, 0.5);
+  box-shadow: 0 0 8px rgba(181, 69, 42, 0.5);
 }
 
 /* ===================
@@ -691,16 +694,16 @@ footer {
 
 /* Card: Foto + Text nebeneinander */
 .jahresbericht-card {
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: var(--radius);
   overflow: hidden;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .jahresbericht-card:hover {
-  border-color: rgba(79, 209, 197, 0.4);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border-color: rgba(181, 69, 42, 0.4);
+  box-shadow: var(--shadow);
 }
 
 .jahresbericht-link {
@@ -725,7 +728,7 @@ footer {
   aspect-ratio: 4 / 3;
   border-radius: 8px;
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface);
   flex-shrink: 0;
 }
 
@@ -818,7 +821,7 @@ footer {
 }
 
 .jahresberichte-details summary:hover {
-  background: rgba(79, 209, 197, 0.15);
+  background: rgba(181, 69, 42, 0.15);
 }
 
 .jahresberichte-details summary:focus {
@@ -1174,13 +1177,13 @@ footer {
   padding: 0.75rem 1rem;
   border-radius: 8px;
   border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface);
   transition: border-color 0.2s ease, background 0.2s ease;
 }
 
 .jahresbericht-nav-link:hover {
   border-color: var(--accent);
-  background: rgba(79, 209, 197, 0.08);
+  background: rgba(181, 69, 42, 0.08);
 }
 
 .jahresbericht-nav-link.prev {
@@ -1286,4 +1289,106 @@ footer {
   .abschnitt h2 {
     font-size: 1.125rem;
   }
+}
+/* ===================
+   Warmes Design: Überschriften, Hero
+   =================== */
+
+h1, h2, h3 {
+  font-family: var(--heading-font);
+}
+
+h2 {
+  font-size: 28px;
+  color: var(--accent);
+}
+
+.panel > h2::after,
+.abschnitt > h2::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 8px;
+  border-radius: 2px;
+  background: var(--accent2);
+}
+
+nav a:hover {
+  color: var(--accent);
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.jahresbericht-card:hover {
+  border-color: var(--accent);
+}
+
+.jahresbericht-cta {
+  color: var(--accent);
+}
+
+/* Hero: Foto ohne Farbüberlagerung, Text darunter */
+.hero {
+  max-width: 1050px;
+  margin: 24px auto 0;
+  padding: 0 18px;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 42vw, 420px);
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.kicker {
+  margin: 0 0 6px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Mobil: Logo oben, die vier Links als eine Zeile darunter */
+@media (max-width: 600px) {
+  .nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding: 10px 12px 8px;
+  }
+
+  .brand {
+    justify-content: center;
+  }
+
+  .logo {
+    width: 28px;
+    height: 28px;
+  }
+
+  nav ul {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  nav a {
+    display: block;
+    padding: 6px 4px;
+    font-size: clamp(13.5px, 4.2vw, 15px);
+    white-space: nowrap;
+  }
+
+  section {
+    scroll-margin-top: 100px;
+  }
+}
+
+.nowrap {
+  white-space: nowrap;
 }
