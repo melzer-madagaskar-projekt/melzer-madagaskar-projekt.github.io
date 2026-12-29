@@ -1065,33 +1065,6 @@ footer {
   font-style: italic;
 }
 
-/* Inhalt, über den noch entschieden werden muss (sichtbar markiert) */
-.zur-pruefung {
-  outline: 2px dashed var(--accent);
-  outline-offset: 2px;
-  padding: 0.5rem;
-  border-radius: 4px;
-}
-
-.zur-pruefung::before {
-  content: "Zur Prüfung: " attr(data-pruefung);
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 600;
-  font-style: normal;
-  color: var(--accent);
-  margin-bottom: 0.25rem;
-}
-
-span.zur-pruefung {
-  padding: 0.1rem 0.25rem;
-}
-
-span.zur-pruefung::before {
-  display: inline;
-  margin-right: 0.25rem;
-}
-
 /* Bildergalerie (2 nebeneinander) */
 .jahresbericht-gallery {
   display: grid;
