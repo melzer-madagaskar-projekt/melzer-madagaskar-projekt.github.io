@@ -1051,6 +1051,12 @@ footer {
   object-fit: cover;
 }
 
+/* Einzelbild ohne Zuschnitt (z. B. Zeitungsartikel) */
+.jahresbericht-figure--ganz img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .jahresbericht-figure figcaption {
   font-size: 0.8125rem;
   color: var(--muted);
